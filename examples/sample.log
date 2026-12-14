@@ -1,0 +1,5 @@
+2026-12-14T09:15:02 INFO  login ok user=sara.ahmed@example.com ip=192.168.1.20
+2026-12-14T09:15:04 WARN  db connect password=demo-password-123 host=db.internal
+2026-12-14T09:15:05 INFO  Authorization: Bearer demoTokenValue123456
+2026-12-14T09:15:07 INFO  payment card 4242 4242 4242 4242 approved
+2026-12-14T09:15:09 INFO  wrote /home/mohamed/app/output.txt in 3 seconds
