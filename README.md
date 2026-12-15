@@ -1,5 +1,7 @@
 # log-redactor — share your log without leaking secrets
 
+[![CI](https://github.com/DarkSoul-96/log-redactor/actions/workflows/ci.yml/badge.svg)](https://github.com/DarkSoul-96/log-redactor/actions/workflows/ci.yml)
+
 For anyone pasting a log into a bug report, a forum, or a chat with support:
 this dependency-free Python CLI replaces emails, IP addresses, tokens,
 passwords, and card numbers with readable placeholders — **offline**, before
